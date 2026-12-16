@@ -12,6 +12,7 @@ import requests
 # ---- Settings: the only part you change for your own data ------------------
 
 URL = "https://earthquake.usgs.gov/fdsnws/event/1/query"
+df.to_csv("raw.csv", index=False)
 PARAMS = {"format": "geojson", "minmagnitude": 2.5, "limit": 500, "orderby": "time"}
 RECORDS_KEY = "features"          # the key that holds the list of records (None if the reply is already a list)
 
