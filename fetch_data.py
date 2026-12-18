@@ -1,6 +1,4 @@
-
 from pathlib import Path
-
 import pandas as pd
 import requests
 
@@ -25,10 +23,10 @@ df = df[[
     "casesPerOneMillion",
     "deathsPerOneMillion",
     "population",
-    "continent"
+    "continent",
 ]]
 
-file_path = Path.cwd() / "raw.csv"
+file_path = Path.cwd() / "DATA" / "raw.csv"
 df.to_csv(file_path, index=False)
 
 print(df.head())
