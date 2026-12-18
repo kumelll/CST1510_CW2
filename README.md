@@ -9,7 +9,7 @@
 
 [Demo Video](https://link-to-video) 
 
-<img src="docs/screenshot-dashboard.png" alt="Dashboard screenshot" width="800">
+<img src="C:\Users\Kumel\Documents\CST1510_CW2\docs\dashboard.png" alt="Dashboard screenshot" width="800">
 
 </div>
 
@@ -58,7 +58,7 @@ streamlit run main.py
 API keys are stored in `.streamlit/secrets.toml`. **Never commit this file.**
 
 ```toml
-API_KEY = "your-key-here"
+
 ```
 
 ## Usage
@@ -68,7 +68,7 @@ API_KEY = "your-key-here"
 3. Add, edit or delete records.
 4. Open the **Chat AI** page to ask questions about the data.
 
-<img src="docs/screenshot-login.png" alt="Login page" width="400"> <img src="docs/screenshot-chat.png" alt="Chat AI page" width="400">
+<img src="C:\Users\Kumel\Documents\CST1510_CW2\docs\login_page.png" alt="Login page" width="400"> <img src="C:\Users\Kumel\Documents\CST1510_CW2\docs\ChatAi.png="Chat AI page" width="400">
 
 ## Project Structure
 
@@ -119,4 +119,4 @@ Built for **CST1510**, Middlesex University.
 
 - **Data:** [disease.sh – Open Disease Data API](https://disease.sh/v3/covid-19/countries)
 - **Libraries:** [requests](https://docs.python-requests.org/en/latest/index.html),  [Streamlit](https://docs.streamlit.io/), [bcrypt](https://pypi.org/project/bcrypt/), [pandas](https://pandas.pydata.org/)
-- **Generative AI:** *state what you used it for, or "Not used"*
+- **Generative AI:** *"Used for debugging database connectivity issues and troubleshooting database connection errors. "*
